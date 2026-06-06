@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tvoříme moderní weby a automatizujeme práci | HSWEB</title>
+    <link rel="icon" href="assets/images/hsweb_logo_1780747982141 - Copy.png" type="image/png">
+    <meta name="description"
+        content="Tvoříme profesionální weby pro lokální podniky a vyvíjíme jednoduché programy pro automatizaci administrativy. Ušetřete čas a získejte více zákazníků. Návrh webu zdarma!">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.png" alt="HSWEB Ikona" class="logo-icon">
+                HSWEB
+            </a>
+            <nav class="nav-links">
+                <a href="#sluzby">Služby</a>
+                <a href="#jak-to-funguje">Jak to funguje</a>
+                <a href="#seo">Co je to SEO?</a>
+                <a href="#kontakt" class="btn btn-outline">Kontakt</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Přepnout motiv">
+                    <!-- Sluníčko (Light mode) -->
+                    <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Měsíc (Dark mode) -->
+                    <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="domu">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-in">Nezávazný návrh webu <strong>zcela ZDARMA</strong></div>
+                    <h1 class="fade-in delay-1">Tvoříme weby a <span class="text-gradient">šetříme váš čas</span>.</h1>
+                    <p class="fade-in delay-2">Zaujměte zákazníky úžasným designem a zjednodušte si život s chytrými
+                        programy, které automaticky vyplňují údaje a dělají nudnou práci za vás.</p>
+                    <div class="hero-buttons fade-in delay-3">
+                        <a href="#kontakt" class="btn btn-primary">Chci návrh zdarma</a>
+                        <a href="#sluzby" class="btn btn-secondary">Zjistit více</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in delay-4">
+                    <div class="glass-panel browser-mockup">
+                        <div class="browser-header">
+                            <span class="dot close"></span>
+                            <span class="dot minimize"></span>
+                            <span class="dot expand"></span>
+                        </div>
+                        <div class="browser-content">
+                            <div class="skeleton-nav">
+                                <div class="sk-logo"></div>
+                                <div class="sk-links">
+                                    <div class="sk-line w-small"></div>
+                                    <div class="sk-line w-small"></div>
+                                    <div class="sk-line w-small"></div>
+                                </div>
+                            </div>
+                            <div class="skeleton-hero">
+                                <div class="sk-line w-large"></div>
+                                <div class="sk-line w-medium"></div>
+                                <div class="sk-button"></div>
+                            </div>
+                            <div class="skeleton-grid">
+                                <div class="sk-card"></div>
+                                <div class="sk-card delay-s"></div>
+                                <div class="sk-card delay-m"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating-bubble bubble-1"></div>
+                    <div class="floating-bubble bubble-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="sluzby">
+            <div class="container">
+                <div class="section-header text-center fade-in">
+                    <h2>Co pro vás můžeme udělat</h2>
+                    <p>Nabízíme komplexní řešení pro lokální podniky, od online vizitky až po úsporu času v kanceláři.
+                    </p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal-up">
+                        <div class="icon-wrapper">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M21 16V8C21 6.89543 20.1046 6 19 6H5C3.89543 6 3 6.89543 3 8V16C3 17.1046 3.89543 18 5 18H19C20.1046 18 21 17.1046 21 16Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M3 10H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Krásné webové stránky</h3>
+                        <p>Navrhneme a naprogramujeme moderní web, který vás odliší od konkurence a vzbudí důvěru.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card reveal-up delay-1">
+                        <div class="icon-wrapper">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Automatizace a programy</h3>
+                        <p>Nebaví vás ručně přepisovat data? Vytvoříme vám malý program, který to vyplní za vás a ušetří
+                            vám hodiny práce.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card reveal-up delay-2">
+                        <div class="icon-wrapper">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18 20V10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M12 20V4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M6 20V14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Lokální zviditelnění (SEO)</h3>
+                        <p>Upravíme váš web tak, aby ho lidé ve vašem okolí snadno našli na Googlu, když hledají vaše
+                            služby.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO Explanation Section -->
+        <section class="seo-section" id="seo">
+            <div class="container">
+                <div class="seo-container glass-card reveal-up">
+                    <div class="seo-content">
+                        <h2>Co to vlastně je to <span class="text-gradient">SEO</span>?</h2>
+                        <p>Často se o tom mluví, ale málokdo to umí jednoduše vysvětlit.</p>
+                        <p>Představte si, že máte tu <strong>nejlepší kavárnu nebo službu ve městě</strong>, ale vaše
+                            prodejna je schovaná v zapadlé uličce, kam nikdo nechodí. Kolemjdoucí o vás prostě neví.</p>
+                        <p>SEO (Optimalizace pro vyhledávače) funguje jako síť jasných, velkých a lákavých ukazatelů
+                            rozmístěných po celém městě, které lidi dovedou přímo k vašim dveřím.</p>
+                        <p>V praxi to znamená, že když někdo do Googlu napíše například <em>"Zámečník Praha"</em>, náš
+                            cíl je zařídit, aby se vaše firma ukázala hned nahoře. K tomu vám web od začátku postavíme.
+                        </p>
+                        <div class="check-list">
+                            <div class="check-item">
+                                <span class="check-icon">✓</span> Více zákazníků z vašeho okolí
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✓</span> Návštěvníci k vám chodí sami
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon">✓</span> Dlouhodobý efekt
+                            </div>
+                        </div>
+                    </div>
+                    <div class="seo-graphic">
+                        <div class="search-mockup">
+                            <div class="search-bar">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                                <span>Nejlepší služby v okolí...</span>
+                            </div>
+                            <div class="search-result highlight">
+                                <div class="result-title">Vaše Firma - Kvalitní služby a rychlé jednání</div>
+                                <div class="result-url">www.vasefirma.cz</div>
+                                <div class="result-desc">Získejte to nejlepší řešení ve vašem městě. Kontaktujte nás
+                                    ještě dnes!</div>
+                            </div>
+                            <div class="search-result">
+                                <div class="result-title">Konkurence bez SEO (Až dole)</div>
+                                <div class="result-url">www.neznama-firma.cz</div>
+                                <div class="result-desc">Popis jejich služeb...</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process" id="jak-to-funguje">
+            <div class="container process-container">
+                <div class="process-image reveal-up">
+                    <div class="glass-panel automation-pipeline">
+                        <div class="pipeline-box">
+                            <div class="box-icon">📄</div>
+                            <div class="box-text">Ruční papírování</div>
+                        </div>
+                        <div class="pipeline-arrow">
+                            <div class="arrow-line"></div>
+                            <div class="pulse-dot"></div>
+                        </div>
+                        <div class="pipeline-box active">
+                            <div class="box-icon">🤖</div>
+                            <div class="box-text">Automatizace</div>
+                        </div>
+                        <div class="pipeline-arrow">
+                            <div class="arrow-line"></div>
+                            <div class="pulse-dot delay"></div>
+                        </div>
+                        <div class="pipeline-box success">
+                            <div class="box-icon">✅</div>
+                            <div class="box-text">Hotovo. Čas ušetřen</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="process-content">
+                    <div class="section-header fade-in">
+                        <h2>Jak probíhá spolupráce?</h2>
+                        <p>Zbytečně věci nekomplikujeme. Vše běží hladce a pro vás bez stresu.</p>
+                    </div>
+                    <div class="steps">
+                        <div class="step-item reveal-up">
+                            <div class="step-number">1</div>
+                            <div class="step-text">
+                                <h3>Povídání o vašich potřebách</h3>
+                                <p>Zavoláme si nebo se sejdeme. Zjistíme, co vás pálí, s čím ztrácíte čas a jak by vám
+                                    web mohl pomoci.</p>
+                            </div>
+                        </div>
+                        <div class="step-item reveal-up delay-1">
+                            <div class="step-number highlight-number">2</div>
+                            <div class="step-text">
+                                <h3>Návrh webu ZDARMA</h3>
+                                <p>Předtím než cokoliv platíte, <strong>vypracujeme vám zdarma hrubý návrh a
+                                        vzhled</strong> vašich budoucích stránek. Abychom měli jistotu, že se vám to
+                                    líbí.</p>
+                            </div>
+                        </div>
+                        <div class="step-item reveal-up delay-2">
+                            <div class="step-number">3</div>
+                            <div class="step-text">
+                                <h3>Realizace (Tvorba a programování)</h3>
+                                <p>Stránky postavíme, nebo vyvineme šikovný program, který bude za vás přepisovat tu
+                                    otravnou administrativu.</p>
+                            </div>
+                        </div>
+                        <div class="step-item reveal-up delay-3">
+                            <div class="step-number">4</div>
+                            <div class="step-text">
+                                <h3>Předání a zaškolení</h3>
+                                <p>Vše vám ukážeme, předáme klíče od webu a jsme vám k dispozici pro případné budoucí
+                                    úpravy.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="kontakt">
+            <div class="container">
+                <div class="contact-wrapper glass-card reveal-up">
+                    <div class="contact-info">
+                        <h2>Napište nám ještě dnes</h2>
+                        <p>Máte zájem o webové stránky, potřebujete poradit, nebo chcete program, který vám ušetří
+                            práci? Nechte nám zprávu a my se brzy ozveme!</p>
+
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                        </path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <span>info@vasweb-kontakt.cz</span>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <span>+420 123 456 789</span>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <span>Praha, Česká republika</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <form action="#" method="POST" id="form-kontakt">
+                            <div class="form-group">
+                                <label for="jmeno">Vaše jméno</label>
+                                <input type="text" id="jmeno" name="jmeno" placeholder="Jan Novák" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="jan@novak.cz" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="zprava">Co potřebujete vyřešit?</label>
+                                <textarea id="zprava" name="zprava" rows="4"
+                                    placeholder="Napište nám, jak vám můžeme pomoci..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Odeslat zprávu</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="assets/images/hsweb_logo_1780747982141 - Copy.png" alt="HSWEB Ikona" class="logo-icon">
+                    HSWEB
+                </a>
+                <p>Pomáháme lokálním firmám růst v online světě a šetřit čas pomocí chytré automatizace.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Odkazy</h4>
+                <a href="#sluzby">Naše služby</a>
+                <a href="#jak-to-funguje">Jak pracujeme</a>
+                <a href="#seo">Co je to SEO</a>
+                <a href="#kontakt">Kontaktujte nás</a>
+            </div>
+            <div class="footer-legal">
+                <p>&copy; 2026 HSWEB. Všechna práva vyhrazena.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
